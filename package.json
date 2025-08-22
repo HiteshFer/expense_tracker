@@ -1,0 +1,27 @@
+{
+  "name": "expense-tracker-backend",
+  "version": "1.0.0",
+  "description": "Node.js + Express backend for Expense Tracker with controllers/services/DB/Swagger + Excel export",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "cross-env NODE_ENV=development node src/server.js",
+    "dev": "cross-env NODE_ENV=development nodemon src/server.js",
+    "lint": "echo \"Add ESLint if needed\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "cross-env": "^10.0.0",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "morgan": "^1.10.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
