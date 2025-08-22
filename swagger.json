@@ -63,7 +63,8 @@
             "type": "string"
           },
           "paymentMethod": {
-            "type": "string"
+           "type": "string",
+           "enum": ["Cash", "Card", "UPI", "NetBanking", "Other"]
           },
           "amount": {
             "type": "number"
